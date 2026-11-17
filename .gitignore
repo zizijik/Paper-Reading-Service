@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/
+.env
+tests/fixtures/out/
+tests/screens/
+eng.traineddata
+dist-artifact/

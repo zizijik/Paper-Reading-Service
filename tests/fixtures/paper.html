@@ -1,0 +1,66 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Thermal Transport in Layered Composites</title>
+<style>
+@page { size: A4; margin: 22mm 16mm 20mm 16mm; }
+body { font-family: "Times New Roman", serif; font-size: 10pt; line-height: 1.25; margin:0; }
+h1 { font-size: 17pt; text-align:center; margin: 0 0 6pt; }
+.authors { text-align:center; font-size: 10pt; margin-bottom: 2pt; }
+.affil { text-align:center; font-size: 9pt; font-style: italic; margin-bottom: 10pt; }
+.abstract { margin: 0 8mm 10pt; font-size: 9.5pt; text-align: justify; }
+.cols { column-count: 2; column-gap: 7mm; text-align: justify; }
+h2 { font-size: 11.5pt; font-weight: bold; margin: 9pt 0 4pt; break-after: avoid; }
+h3 { font-size: 10.5pt; font-weight: bold; font-style: italic; margin: 7pt 0 3pt; break-after: avoid; }
+p { margin: 0 0 4pt; text-indent: 1em; }
+.eq { margin: 6pt 0; font-style: italic; display:flex; justify-content: space-between; }
+.eq span.n { font-style: normal; }
+table { border-collapse: collapse; margin: 4pt auto; font-size: 9pt; }
+td, th { padding: 2pt 9pt; border-top: 0.5pt solid #000; }
+.cap { font-size: 9pt; margin: 3pt 0 8pt; text-indent: 0; }
+.fig { border: 1px solid #444; height: 90pt; margin: 6pt 0 2pt; background: repeating-linear-gradient(45deg,#eee,#eee 6px,#ccc 6px,#ccc 12px); }
+.refs p { text-indent: -1.5em; padding-left: 1.5em; font-size: 8.5pt; }
+.fn { font-size: 8pt; border-top: 0.5pt solid #000; padding-top: 2pt; margin: 8pt 0; }
+</style></head><body>
+<h1>Thermal Transport in Layered Graphite–Epoxy Composites Under Cyclic Loading</h1>
+<div class="authors">Mira K. Halden<sup>1</sup>, Tomas R. Vey<sup>2</sup></div>
+<div class="affil"><sup>1</sup>Department of Materials Engineering, Northfield Institute of Technology<br><sup>2</sup>Laboratory for Applied Thermophysics, Eastbridge University</div>
+<div class="abstract"><b>Abstract</b> — We investigate how cyclic mechanical loading changes the effective through-plane thermal conductivity of layered graphite–epoxy composites. Specimens with filler volume fractions between 5% and 25% were cycled up to 10<sup>4</sup> times at a strain amplitude of 0.4%. The conductivity decreased by up to 18% after 10<sup>4</sup> cycles, and the decrease was largest for the 25% specimens. We attribute part of this change to interfacial debonding, although other mechanisms cannot be excluded. These results suggest that thermal design margins for composite heat spreaders should account for mechanical fatigue.</div>
+<div class="cols">
+<h2>1. Introduction</h2>
+<p>Polymer composites filled with graphite flakes are widely used as lightweight heat spreaders in electronic packaging [1, 2]. Their effective thermal conductivity depends strongly on the filler volume fraction, flake orientation, and the thermal boundary resistance between filler and matrix [3]. While the static thermal properties of these materials have been studied extensively, comparatively little is known about how they evolve under repeated mechanical loading.</p>
+<p>Cyclic loading can initiate microcracks and debonding at the filler–matrix interface. Such defects are expected to increase the interfacial thermal resistance, but direct measurements during fatigue remain scarce [4]. In this work, we measure the through-plane conductivity k<sub>⊥</sub> of layered specimens before and after cyclic loading and compare the results with an effective medium model. The main contributions of this paper are a systematic fatigue–conductivity dataset and an analysis of the interfacial resistance that is consistent with it.</p>
+<h2>2. Materials and Methods</h2>
+<h3>2.1. Specimen preparation</h3>
+<p>Natural graphite flakes with a mean lateral size of 45 μm were dispersed in a bisphenol-A epoxy resin at volume fractions φ = 0.05, 0.10, 0.15, and 0.25. The mixtures were cast in layers of 0.5 mm thickness and cured at 120 °C for 2 h. Five specimens were prepared for each volume fraction.</p>
+<h3>2.2. Cyclic loading and thermal measurement</h3>
+<p>Specimens were loaded in three-point bending at 5 Hz with a strain amplitude of 0.4%. The thermal conductivity was measured with a steady-state guarded hot plate at a mean temperature of 25 °C after 0, 10<sup>2</sup>, 10<sup>3</sup>, and 10<sup>4</sup> cycles. The conductivity was obtained from Fourier's law,</p>
+<div class="eq"><span></span><span>k = q″ L / ΔT,</span><span class="n">(1)</span></div>
+<p>where q″ is the heat flux, L is the specimen thickness, and ΔT is the temperature difference across the specimen. The measurement uncertainty was estimated as ±3% from repeated measurements on a reference sample.</p>
+<h2>3. Model</h2>
+<p>We describe the composite with the Maxwell–Garnett effective medium approximation including an interfacial thermal resistance R<sub>b</sub>. The effective conductivity is written as</p>
+<div class="eq"><span></span><span>k<sub>eff</sub> = k<sub>m</sub> [1 + 2φ(β − 1)] / [1 − φ(β − 1)],</span><span class="n">(2)</span></div>
+<p>where k<sub>m</sub> is the matrix conductivity and β depends on the filler conductivity, the flake thickness, and R<sub>b</sub>. Fitting Eq. (2) to the uncycled data gives R<sub>b</sub> = 2.1 × 10<sup>−8</sup> m<sup>2</sup>K/W. We assume that R<sub>b</sub> is the only parameter that changes during cycling; this assumption is examined in Section 5.</p>
+<h2>4. Results</h2>
+<p>Table 1 summarizes the measured conductivities. For all volume fractions the conductivity decreased monotonically with the number of cycles. The relative decrease after 10<sup>4</sup> cycles was 6% for φ = 0.05 and 18% for φ = 0.25.</p>
+<div class="cap"><b>Table 1.</b> Through-plane thermal conductivity (W/m·K) at 25 °C versus number of cycles N.</div>
+<table><tr><th>φ</th><th>N = 0</th><th>N = 10³</th><th>N = 10⁴</th></tr>
+<tr><td>0.05</td><td>0.50</td><td>0.49</td><td>0.47</td></tr>
+<tr><td>0.10</td><td>0.82</td><td>0.78</td><td>0.74</td></tr>
+<tr><td>0.25</td><td>1.70</td><td>1.55</td><td>1.39</td></tr></table>
+<div class="fig"></div>
+<div class="cap"><b>Fig. 1.</b> Fitted interfacial resistance R<sub>b</sub> as a function of cycle number for φ = 0.25.</div>
+<p>When Eq. (2) was refitted at each cycle count, R<sub>b</sub> increased from 2.1 × 10<sup>−8</sup> to 3.4 × 10<sup>−8</sup> m<sup>2</sup>K/W for φ = 0.25 (Fig. 1). The fitted values for the lower volume fractions showed larger scatter, and their trend was not statistically significant within the measurement uncertainty.</p>
+<h2>5. Discussion</h2>
+<p>The larger decrease at high filler fractions is consistent with a mechanism in which interfacial debonding dominates the change in conductivity, since the total interfacial area grows with φ. However, flake reorientation and matrix microcracking could produce similar trends, and our measurements cannot separate these contributions. Microscopic observations of the cycled specimens would be needed to confirm the mechanism.</p>
+<p>The study has several limitations. Only one strain amplitude and one loading frequency were examined, and all measurements were performed at room temperature. The behavior at elevated operating temperatures, which are typical for electronic packaging, therefore remains to be established.</p>
+<h2>6. Conclusions</h2>
+<p>Cyclic loading reduced the through-plane conductivity of graphite–epoxy composites by 6–18% after 10<sup>4</sup> cycles. The reduction increased with filler fraction, and an effective medium analysis attributes it to an increase in interfacial resistance. Thermal designs that rely on these materials should consider fatigue-induced degradation.</p>
+<div class="fn">This manuscript is a synthetic test fixture created for software validation; the data are not real measurements.</div>
+<h2>References</h2>
+<div class="refs">
+<p>[1] A. Author, B. Writer, Thermal interface materials for electronics, J. Therm. Sci. 12 (2019) 101–115.</p>
+<p>[2] C. Researcher, Graphite-filled polymers for heat spreading, Compos. Part A 88 (2020) 220–231.</p>
+<p>[3] D. Scholar, E. Analyst, Interfacial thermal resistance in flake composites, Int. J. Heat Mass Transf. 150 (2021) 119–130.</p>
+<p>[4] F. Tester, Fatigue of polymer composites: a review, Mater. Des. 201 (2022) 109–125.</p>
+</div>
+</div>
+</body></html>
